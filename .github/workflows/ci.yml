@@ -1,0 +1,15 @@
+name: Ticket System CI
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Код татах
+        uses: actions/checkout@v4
+      - name: Node.js суулгах
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Автомат тест ажиллуулах
+        run: npm test
